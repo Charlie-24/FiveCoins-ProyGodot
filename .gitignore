@@ -1,0 +1,7 @@
+# Caché de Godot (se regenera al abrir el proyecto)
+.godot/
+.import/
+
+# Archivos del sistema
+Thumbs.db
+.DS_Store
